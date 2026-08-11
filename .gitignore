@@ -1,0 +1,29 @@
+# Variáveis e credenciais
+.env
+client_secret*.json
+
+# Banco de dados local
+*.sqlite
+*.sqlite3
+instance/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Python e testes
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Sessões e arquivos temporários
+.sessions/
+*.log
+*.tmp
+
+# Editores e sistema operacional
+.DS_Store
+.vscode/

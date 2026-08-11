@@ -1,0 +1,14 @@
+:root { color-scheme: light; font-family: Inter, system-ui, sans-serif; color: #172033; background: #eef2f7; }
+* { box-sizing: border-box; }
+body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 1rem; }
+.card { width: min(100%, 34rem); padding: clamp(1.5rem, 5vw, 3rem); background: #fff; border-radius: 1rem; box-shadow: 0 1rem 3rem #1720331a; }
+.eyebrow { color: #526072; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+h1 { margin: .25rem 0 1rem; font-size: clamp(2rem, 8vw, 3rem); }
+.button { display: inline-block; margin-top: 1rem; border: 0; border-radius: .55rem; padding: .8rem 1rem; background: #1769e0; color: #fff; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+.button:hover, .button:focus-visible { background: #0f50ad; }
+.secondary { background: #39465a; }
+.alert { margin: 1rem 0; padding: .8rem; border-left: .25rem solid #b42318; background: #fff1f0; color: #7a271a; }
+.success { padding: .8rem; border-left: .25rem solid #16803c; background: #ecfdf3; color: #116329; }
+dl div { display: flex; gap: .5rem; margin: .6rem 0; overflow-wrap: anywhere; }
+dt { font-weight: 700; } dd { margin: 0; }
+
